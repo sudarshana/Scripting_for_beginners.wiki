@@ -18,7 +18,7 @@ To open the file:
 **bash-3.2$** vi timer.sh 
 
 * Type **i** 
-You see the -- INSERT -- prompt at the bottom of the doc. 
+You will see the -- INSERT -- prompt at the bottom of the doc  
 * Use the arrow keys to move your cursor
 * Make the edits
 * Press **esc**
