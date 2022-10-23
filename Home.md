@@ -4,6 +4,28 @@ Let's say, timer.sh is the file name.
 **bash-3.2$** vi timer.sh
 
 
+### Saving a file in vi
+
+* Press **esc**
+* Type **:wq**
+* Press **Enter**
+
+### Editing a file in vi
+
+Let's say, timer.sh is the file name. 
+
+To open the file:
+**bash-3.2$** vi timer.sh 
+
+* Type **i** 
+You see the -- INSERT -- prompt at the bottom of the doc. 
+* Use the arrow keys to move your cursor
+* Make the edits
+* Press **esc**
+* Type **:wq**
+* Press **Enter**
+
+
 ### Making a shell program executable 
 
 Let's say, timer.sh is the file name. 
